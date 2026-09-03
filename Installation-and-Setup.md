@@ -102,7 +102,7 @@ Place these in ComfyUI's `models/` directories:
 
 | Model File | Location | Used By |
 | --- | --- | --- |
-| [flux-2-klein-base-4b-fp8.safetensors](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4b-fp8/blob/main/flux-2-klein-base-4b-fp8.safetensors) | models/diffusion_models/ | Flux 2 Klein 4B img2img |
+| [flux-2-klein-4b-fp8.safetensors](https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8/blob/main/flux-2-klein-4b-fp8.safetensors) | models/diffusion_models/ | Flux 2 Klein 4B img2img |
 | [full_encoder_small_decoder.safetensors](https://huggingface.co/black-forest-labs/FLUX.2-small-decoder/blob/main/full_encoder_small_decoder.safetensors) | models/vae/ | Flux 2 Klein VAE |
 
 - Z-Image and Flux.2 Klein Text Encoder
