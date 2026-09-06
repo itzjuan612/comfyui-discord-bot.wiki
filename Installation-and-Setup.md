@@ -11,7 +11,7 @@
 ### 2. Install Python Dependencies
 
 ```bash
-cd E:\comfy\comfyuidiscord
+cd <folder where the bot is located>
 python -m pip install -r requirements.txt
 ```
 
