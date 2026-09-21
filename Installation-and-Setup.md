@@ -82,8 +82,8 @@ Place these in ComfyUI's `models/` directories:
 
 | Model File | Location | Used By |
 | --- | --- | --- |
-| [ideogram4_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/Ideogram-4/blob/main/diffusion_models/ideogram4_fp8_scaled.safetensors) | models/unet/ (or models/diffusion_models/) | Ideogram 4 text-to-image |
-| [ideogram4_unconditional_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/Ideogram-4/blob/main/diffusion_models/ideogram4_unconditional_fp8_scaled.safetensors) | models/unet/ | Ideogram 4 (unconditional branch) |
+| [ideogram4_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Ideogram-4/blob/main/diffusion_models/ideogram4_int8_convrot.safetensors) | models/unet/ (or models/diffusion_models/) | Ideogram 4 text-to-image |
+| [ideogram4_unconditional_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Ideogram-4/blob/main/diffusion_models/ideogram4_unconditional_int8_convrot.safetensors) | models/unet/ | Ideogram 4 (unconditional branch) |
 | [flux2-vae.safetensors](https://huggingface.co/Comfy-Org/flux2-dev/blob/main/split_files/vae/flux2-vae.safetensors) | models/vae/ | Ideogram 4 VAE |
 
 - Z-Image Turbo & Base - Image Generation
