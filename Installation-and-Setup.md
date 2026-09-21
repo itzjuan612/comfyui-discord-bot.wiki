@@ -126,7 +126,7 @@ Place these in ComfyUI's `models/` directories:
 | [qwen_3_4b.safetensors](https://huggingface.co/Comfy-Org/z_image_turbo/blob/main/split_files/text_encoders/qwen_3_4b.safetensors) | models/text_encoders/ | Z-Image and Flux.2 Klein Text Encoder |
 
 - Ideogram and Qwen Image 2.1 Text Encoders
-> Both Ideogram 4 and Qwen Image 2.1 use Qwen 3 VL 8B as their text encoder. There are four distinct quantizations, higher quant means better prompt processing. FP8 and INT8 are good enough, BF16 is best quality. You can also try W4A8 quant which is a 4 bit quant with 8 bit activations.
+> Both Ideogram 4 and Qwen Image 2.1 use Qwen 3 VL 8B as their text encoder. There are four distinct quantizations, higher quant means better prompt processing. INT8 is VRAM friendly, BF16 is best quality. You can also try W4A8 quant which is a 4 bit quant with 8 bit activations.
 
 | Model File | Location | Used By |
 | --- | --- | --- |
