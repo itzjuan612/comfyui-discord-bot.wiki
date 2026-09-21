@@ -99,7 +99,7 @@ Place these in ComfyUI's `models/` directories:
 | [z_image_turbo_nvfp4.safetensors](https://huggingface.co/Comfy-Org/z_image_turbo/blob/main/split_files/diffusion_models/z_image_turbo_nvfp4.safetensors) | models/diffusion_models | Z-Image **Turbo** NVFP4 (4.51 GB)
 | [ae.safetensors](https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors) | models/vae | Z-Image VAE
 
-- Qwen Image 2.1 - Image Generation (NEW!)
+- Qwen Image 2.1 - Image Generation and Editing (NEW!)
 > You only need to download either the BF16 or INT8 diffusion model, along with the VAE. BF16 is best quality, INT8 is VRAM friendly.
 > Make sure to specify the correct name of the default model the bot will use in config.yaml
 
