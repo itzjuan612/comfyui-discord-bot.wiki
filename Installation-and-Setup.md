@@ -106,7 +106,7 @@ Place these in ComfyUI's `models/` directories:
 | Model File | Location | Used By |
 | --- | --- | --- |
 | [qwen_image_2.1_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/diffusion_models/qwen_image_2.1_bf16.safetensors) | models/diffusion_models | Qwen Image 2.1 BF16 (14.2 GB)
-| [qwen_image_2.1_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/diffusion_models/qwen_image_2.1_int8_convrot.safetensors) | models/diffusion_models | Qwen Image 2.1 INT 8 Convrot (7.26 GB)
+| [qwen_image_2.1_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/diffusion_models/qwen_image_2.1_int8_convrot.safetensors) | models/diffusion_models | Qwen Image 2.1 INT 8 Convrot (7.26 GB) - Recommended
 |[qwen_image_2.1_vae_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors) | models/vae | Qwen Image 2.1 VAE |
 
 - Flux.2 Klein Image Edit
