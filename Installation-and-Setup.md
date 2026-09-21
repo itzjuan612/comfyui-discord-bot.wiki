@@ -99,6 +99,16 @@ Place these in ComfyUI's `models/` directories:
 | [z_image_turbo_nvfp4.safetensors](https://huggingface.co/Comfy-Org/z_image_turbo/blob/main/split_files/diffusion_models/z_image_turbo_nvfp4.safetensors) | models/diffusion_models | Z-Image **Turbo** NVFP4 (4.51 GB)
 | [ae.safetensors](https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors) | models/vae | Z-Image VAE
 
+- Qwen Image 2.1 - Image Generation (NEW!)
+> You only need to download either the BF16 or INT8 diffusion model, along with the VAE. BF16 is best quality, INT8 is VRAM friendly.
+> Make sure to specify the correct name of the default model the bot will use in config.yaml
+
+| Model File | Location | Used By |
+| --- | --- | --- |
+| [qwen_image_2.1_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/diffusion_models/qwen_image_2.1_bf16.safetensors) | models/diffusion_models | Qwen Image 2.1 BF16 (14.2 GB)
+| [qwen_image_2.1_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/diffusion_models/qwen_image_2.1_int8_convrot.safetensors) | models/diffusion_models | Qwen Image 2.1 INT 8 Convrot (7.26 GB)
+|[qwen_image_2.1_vae_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors) | models/vae | Qwen Image 2.1 VAE |
+
 - Flux.2 Klein Image Edit
 
 | Model File | Location | Used By |
