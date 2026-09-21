@@ -131,8 +131,8 @@ Place these in ComfyUI's `models/` directories:
 | Model File | Location | Used By |
 | --- | --- | --- |
 | [qwen3vl_8b_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/text_encoders/qwen3vl_8b_bf16.safetensors) | models/text_encoders/ | Qwen 3 VL 8B BF16 (17.5 GB) |
-| [qwen3vl_8b_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/Ideogram-4/blob/main/text_encoders/qwen3vl_8b_fp8_scaled.safetensors) | models/text_encoders/ | Qwen 3 VL 8B FP8 Scaled (10.18 GB) - Recommended |
-| [qwen3vl_8b_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors) | models/text_encoders/ | Qwen 3 VL 8B INT8 Convrot (9.35 GB) |
+| [qwen3vl_8b_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/Ideogram-4/blob/main/text_encoders/qwen3vl_8b_fp8_scaled.safetensors) | models/text_encoders/ | Qwen 3 VL 8B FP8 Scaled (10.18 GB) |
+| [qwen3vl_8b_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors) | models/text_encoders/ | Qwen 3 VL 8B INT8 Convrot (9.35 GB) - Recommended |
 | [qwen3vl_8b_w4a8.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/text_encoders/qwen3vl_8b_w4a8.safetensors) | models/text_encoders/ | Qwen 3 VL 8B W4A8 (6.31 GB) |
 
 ## Upscalers
