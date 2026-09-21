@@ -67,6 +67,8 @@ git clone https://github.com/ltdrdata/was-node-suite-comfyui
 
 Place these in ComfyUI's `models/` directories:
 
+## Diffusion Models Weights
+
 - Stable Diffusion XL
 > Make sure to specify the correct name of the default checkpoint the bot will use in config.yaml
 
@@ -83,7 +85,6 @@ Place these in ComfyUI's `models/` directories:
 | [ideogram4_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/Ideogram-4/blob/main/diffusion_models/ideogram4_fp8_scaled.safetensors) | models/unet/ (or models/diffusion_models/) | Ideogram 4 text-to-image |
 | [ideogram4_unconditional_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/Ideogram-4/blob/main/diffusion_models/ideogram4_unconditional_fp8_scaled.safetensors) | models/unet/ | Ideogram 4 (unconditional branch) |
 | [flux2-vae.safetensors](https://huggingface.co/Comfy-Org/flux2-dev/blob/main/split_files/vae/flux2-vae.safetensors) | models/vae/ | Ideogram 4 VAE |
-| [qwen3vl_8b_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/Ideogram-4/blob/main/text_encoders/qwen3vl_8b_fp8_scaled.safetensors) | models/text_encoders/ | Ideogram 4 CLIP |
 
 - Z-Image Turbo & Base - Image Generation
 > You only need to download one of these diffusion models, along with the VAE. NVFP4 is the lightest and fastest, while BF16 has the best quality.
@@ -105,6 +106,8 @@ Place these in ComfyUI's `models/` directories:
 | [flux-2-klein-4b-fp8.safetensors](https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8/blob/main/flux-2-klein-4b-fp8.safetensors) | models/diffusion_models/ | Flux 2 Klein 4B img2img |
 | [full_encoder_small_decoder.safetensors](https://huggingface.co/black-forest-labs/FLUX.2-small-decoder/blob/main/full_encoder_small_decoder.safetensors) | models/vae/ | Flux 2 Klein VAE |
 
+## Text Encoders
+
 - Z-Image and Flux.2 Klein Text Encoder
 > Both models use the same text encoder.
 
@@ -112,7 +115,18 @@ Place these in ComfyUI's `models/` directories:
 | --- | --- | --- |
 | [qwen_3_4b.safetensors](https://huggingface.co/Comfy-Org/z_image_turbo/blob/main/split_files/text_encoders/qwen_3_4b.safetensors) | models/text_encoders/ | Z-Image and Flux.2 Klein Text Encoder |
 
-- Upscalers
+- Ideogram and Qwen Image 2.1 Text Encoders
+> Both Ideogram 4 and Qwen Image 2.1 use Qwen 3 VL 8B as their text encoder. There are four distinct quantizations, higher quant means better prompt processing. FP8 and INT8 are good enough, BF16 is best quality. You can also try W4A8 quant which is a 4 bit quant with 8 bit activations.
+
+| Model File | Location | Used By |
+| --- | --- | --- |
+| [qwen3vl_8b_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/text_encoders/qwen3vl_8b_bf16.safetensors) | models/text_encoders/ | Qwen 3 VL 8B BF16 (17.5 GB) |
+| [qwen3vl_8b_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/Ideogram-4/blob/main/text_encoders/qwen3vl_8b_fp8_scaled.safetensors) | models/text_encoders/ | Qwen 3 VL 8B FP8 Scaled (10.18 GB) - Recommended |
+| [qwen3vl_8b_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors) | models/text_encoders/ | Qwen 3 VL 8B INT8 Convrot (9.35 GB) |
+| [qwen3vl_8b_w4a8.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/text_encoders/qwen3vl_8b_w4a8.safetensors) | models/text_encoders/ | Qwen 3 VL 8B W4A8 (6.31 GB) |
+
+## Upscalers
+
 > SeedVR2 and FlashVSR nodes can auto-download their weights on first use.
 
 | Model File | Location | Used By |
