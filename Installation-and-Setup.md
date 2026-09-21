@@ -1,6 +1,6 @@
 # Setup of Juan's ComfyUI Discord Bot
 
-### 1. Prerequisites
+# 1. Prerequisites
 
 - Python 3.10+
 - ComfyUI running and accessible over HTTP (default port 8188)
@@ -8,7 +8,7 @@
 - A Discord bot token (create one at https://discord.com/developers/applications)
 - An LLM endpoint (OpenAI-compatible API, LM Studio, etc.)
 
-### 2. Install Python Dependencies
+# 2. Install Python Dependencies
 
 ```bash
 cd <folder where the bot is located>
@@ -17,7 +17,7 @@ python -m pip install -r requirements.txt
 
 Or simply run `start.bat`, which auto-installs missing dependencies and generates `config.yaml` if it doesn't exist.
 
-### 3. Configure `config.yaml`
+# 3. Configure `config.yaml`
 
 The bot auto-generates `config.yaml` on first run with sensible defaults (and you can also use `config.example.yaml` as a template). After it appears, edit the following sections:
 
@@ -44,7 +44,7 @@ nsfw:
   extra_terms: []                    # optional: extra NSFW keywords beyond the built-in list
 ```
 
-### 4. Install ComfyUI Custom Nodes
+# 4. Install ComfyUI Custom Nodes
 
 Clone these repositories into ComfyUI's `custom_nodes/` folder:
 
@@ -63,7 +63,7 @@ git clone https://github.com/kijai/ComfyUI-KJNodes
 git clone https://github.com/ltdrdata/was-node-suite-comfyui
 ```
 
-### 5. Download Model Weights
+# 5. Download Model Weights
 
 Place these in ComfyUI's `models/` directories:
 
@@ -135,7 +135,7 @@ Place these in ComfyUI's `models/` directories:
 | `ema_vae_fp16.safetensors` | models/SEEDVR2 (auto-downloaded by node) | SeedVR2 VAE |
 | `FlashVSR-v1.1` | auto-downloaded by the FlashVSR node | FlashVSR upscale |
 
-### 6. Start the Bot
+# 6. Start the Bot
 
 ```bash
 start.bat
