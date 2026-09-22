@@ -52,8 +52,10 @@ Clone these repositories into ComfyUI's `custom_nodes/` folder:
 | --- | --- | --- |
 | `ComfyUI-SeedVR2_VideoUpscaler` | https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler | SeedVR2 upscale workflow |
 | `ComfyUI-FlashVSR_Ultra_Fast` | https://github.com/lihaoyun6/ComfyUI-FlashVSR_Ultra_Fast/ | FlashVSR upscale workflow |
-| `KJNodes for ComfyUI` | https://github.com/kijai/ComfyUI-KJNodes | Ideogram 4 generator & prompt-gen workflow (provides `ResolutionSelector`, `CustomCombo`, `Ideogram4Scheduler`, `DualModelGuider`, `CFGOverride`, `ReferenceLatent`, `EmptyFlux2LatentImage`, `Flux2Scheduler`, `ImageScaleToTotalPixels`, `GetImageSize`, `Random Number`) |
+| `KJNodes for ComfyUI` | https://github.com/kijai/ComfyUI-KJNodes | Ideogram 4 generator & prompt-gen workflow (provides `ResolutionSelector`, `CustomCombo`, `Ideogram4Scheduler`, `DualModelGuider`, `CFGOverride`, `ReferenceLatent`, `EmptyFlux2LatentImage`, `Flux2Scheduler`, `ImageScaleToTotalPixels`, `GetImageSize`, `Random Number`); Qwen Image 2.1 T2I (provides `PathchSageAttentionKJ` and `ResolutionSelector`) |
 | `was-node-suite-comfyui` | https://github.com/ltdrdata/was-node-suite-comfyui | SDXL text-to-image workflow (provides `CLIP Input Switch` and `VAE Input Switch` used to route bundled vs. separate CLIP/VAE) |
+| `AlekPet Nodes for ComfyUI` | https://github.com/AlekPet/ComfyUI_Custom_Nodes_AlekPet | Qwen Image 2.1 T2I (provides `GoogleTranslateTextNode` — translates the prompt auto → English before encoding) |
+| `Comfyui-Spectrum-Qwen2.1` | https://github.com/awdqwdasdg/Comfyui-Spectrum-Qwen2.1 | Qwen Image 2.1 T2I (provides `SpectrumQwenImage21` — sampling acceleration between the SageAttention patch and the KSampler) |
 
 ```bash
 cd ComfyUI/custom_nodes
@@ -61,6 +63,8 @@ git clone https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler
 git clone https://github.com/lihaoyun6/ComfyUI-FlashVSR_Ultra_Fast
 git clone https://github.com/kijai/ComfyUI-KJNodes
 git clone https://github.com/ltdrdata/was-node-suite-comfyui
+git clone https://github.com/AlekPet/ComfyUI_Custom_Nodes_AlekPet
+git clone https://github.com/awdqwdasdg/Comfyui-Spectrum-Qwen2.1
 ```
 
 # 5. Download Model Weights
