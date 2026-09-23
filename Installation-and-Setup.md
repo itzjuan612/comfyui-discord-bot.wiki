@@ -55,7 +55,8 @@ Clone these repositories into ComfyUI's `custom_nodes/` folder:
 | `KJNodes for ComfyUI` | https://github.com/kijai/ComfyUI-KJNodes | Ideogram 4 generator & prompt-gen workflow (provides `ResolutionSelector`, `CustomCombo`, `Ideogram4Scheduler`, `DualModelGuider`, `CFGOverride`, `ReferenceLatent`, `EmptyFlux2LatentImage`, `Flux2Scheduler`, `ImageScaleToTotalPixels`, `GetImageSize`, `Random Number`); Qwen Image 2.1 T2I (provides `PathchSageAttentionKJ` and `ResolutionSelector`) |
 | `was-node-suite-comfyui` | https://github.com/ltdrdata/was-node-suite-comfyui | SDXL text-to-image workflow (provides `CLIP Input Switch` and `VAE Input Switch` used to route bundled vs. separate CLIP/VAE) |
 | `AlekPet Nodes for ComfyUI` | https://github.com/AlekPet/ComfyUI_Custom_Nodes_AlekPet | Qwen Image 2.1 T2I (provides `GoogleTranslateTextNode` — translates the prompt auto → English before encoding) |
-| `Comfyui-Spectrum-Qwen2.1` | https://github.com/awdqwdasdg/Comfyui-Spectrum-Qwen2.1 | Qwen Image 2.1 T2I (provides `SpectrumQwenImage21` — sampling acceleration between the SageAttention patch and the KSampler) |
+| `Comfyui-Spectrum-Qwen2.1` | https://github.com/awdqwdasdg/Comfyui-Spectrum-Qwen2.1 | Qwen Image 2.1 T2I (provides `SpectrumQwenImage21` — sampling acceleration between the attention backend and the KSampler) |
+| `ComfyUI-Easy-Use` | https://github.com/yolain/ComfyUI-Easy-Use | Qwen Image 2.1 T2I (**required** — the reworked T2I workflow will not load without it) |
 
 ```bash
 cd ComfyUI/custom_nodes
@@ -65,6 +66,7 @@ git clone https://github.com/kijai/ComfyUI-KJNodes
 git clone https://github.com/ltdrdata/was-node-suite-comfyui
 git clone https://github.com/AlekPet/ComfyUI_Custom_Nodes_AlekPet
 git clone https://github.com/awdqwdasdg/Comfyui-Spectrum-Qwen2.1
+git clone https://github.com/yolain/ComfyUI-Easy-Use
 ```
 
 # 5. Download Model Weights
@@ -103,15 +105,16 @@ Place these in ComfyUI's `models/` directories:
 | [z_image_turbo_nvfp4.safetensors](https://huggingface.co/Comfy-Org/z_image_turbo/blob/main/split_files/diffusion_models/z_image_turbo_nvfp4.safetensors) | models/diffusion_models | Z-Image **Turbo** NVFP4 (4.51 GB)
 | [ae.safetensors](https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors) | models/vae | Z-Image VAE
 
-- Qwen Image 2.1 - Image Generation and Editing (NEW!)
+- Qwen Image 2.1 - Image Generation and Editing
 > You only need to download either the BF16 or INT8 diffusion model, along with the VAE. BF16 is best quality, INT8 is VRAM friendly.
 > Make sure to specify the correct name of the default model the bot will use in config.yaml
 
 | Model File | Location | Used By |
 | --- | --- | --- |
 | [qwen_image_2.1_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/diffusion_models/qwen_image_2.1_bf16.safetensors) | models/diffusion_models | Qwen Image 2.1 BF16 (14.2 GB)
-| [qwen_image_2.1_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/diffusion_models/qwen_image_2.1_int8_convrot.safetensors) | models/diffusion_models | Qwen Image 2.1 INT 8 Convrot (7.26 GB) - Recommended
-|[qwen_image_2.1_vae_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors) | models/vae | Qwen Image 2.1 VAE |
+| [qwen_image_2.1_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/blob/main/diffusion_models/qwen_image_2.1_int8_convrot.safetensors) | models/diffusion_models | Qwen Image 2.1 INT8 Convrot (7.26 GB) - Recommended
+| [qwen_image_2.1_vae_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors) | models/vae | Qwen Image 2.1 VAE |
+| [qwen-image-2.1-fix-1.0-comfy.safetensors](https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/blob/main/qwen-image-2.1-fix-1.0-comfy.safetensors) | models/loras/ | Qwen Image 2.1 **Fix LoRA** — default LoRA applied by `/qwen_image` and `/qwen_edit` (set `lora: ""` in config or pass `lora: none` to disable) |
 
 - Flux.2 Klein Image Edit
 
