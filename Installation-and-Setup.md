@@ -132,6 +132,8 @@ Place these in ComfyUI's `models/` directories:
 
 - Ideogram and Flux 3 Klein VAE
 > Both Ideogram and Flux 3 Klein use the same variable auto encoder.
+| Model File | Location | Used By |
+| --- | --- | --- |
 | [flux2-vae.safetensors](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/main/vae/flux2-vae.safetensors) | models/vae/ | Flux 3 Klein T2I / Edit and Ideogram 4 VAE |
 
 ## Text Encoders
