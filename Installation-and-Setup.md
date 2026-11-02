@@ -123,12 +123,14 @@ Place these in ComfyUI's `models/` directories:
 | [qwen_image_2.1_vae_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors) | models/vae | Qwen Image 2.1 VAE |
 | [qwen-image-2.1-fix-1.0-comfy.safetensors](https://huggingface.co/e-n-v-y/Qwen-Image-2.1-Fix/blob/main/qwen-image-2.1-fix-1.0-comfy.safetensors) | models/loras/ | Qwen Image 2.1 **Fix LoRA** — default LoRA applied by `/qwen_image` and `/qwen_edit` (set `lora: ""` in config or pass `lora: none` to disable) |
 
-- Flux.2 Klein Image Edit
+- Flux 3 Klein - Image Generation and Editing
+> Both the T2I (`/flux_image`) and Edit (`/flux_edit`, one or two images) workflows use the same diffusion model and VAE.
+> Make sure the default model name in config.yaml matches the diffusion model file.
 
 | Model File | Location | Used By |
 | --- | --- | --- |
-| [flux-2-klein-4b-fp8.safetensors](https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8/blob/main/flux-2-klein-4b-fp8.safetensors) | models/diffusion_models/ | Flux 2 Klein 4B img2img |
-| [full_encoder_small_decoder.safetensors](https://huggingface.co/black-forest-labs/FLUX.2-small-decoder/blob/main/full_encoder_small_decoder.safetensors) | models/vae/ | Flux 2 Klein VAE |
+| [flux3-image-klein-base-int8-convrot.safetensors](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/main/diffusion_models/flux3-image-klein-base-int8-convrot.safetensors) | models/diffusion_models/ | Flux 3 Klein T2I and Edit (INT8 Convrot base) |
+| [flux2-vae.safetensors](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/main/vae/flux2-vae.safetensors) | models/vae/ | Flux 3 Klein T2I and Edit (same file as the Ideogram 4 VAE) |
 
 ## Text Encoders
 
@@ -137,6 +139,14 @@ Place these in ComfyUI's `models/` directories:
 | Model File | Location | Used By |
 | --- | --- | --- |
 | [qwen3-4b_int8_convrot_fp16emixed.safetensors](https://huggingface.co/martin-rizzo/Qwen3-4B-INT8-ConvRot-ComfyUI/blob/main/qwen3-4b_int8_convrot_fp16emixed.safetensors) | models/text_encoders/ | Z-Image Text Encoder |
+
+- Flux 3 Klein Text Encoders
+> Both the T2I (`/flux_image`) and Edit (`/flux_edit`) workflows use both encoders: the 4B encoder conditions the image, and the 9B upsampler rewrites the prompt.
+
+| Model File | Location | Used By |
+| --- | --- | --- |
+| [qwen3vl_4b_int8_convrot.safetensors](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/main/text_encoders/qwen3vl_4b_int8_convrot.safetensors) | models/text_encoders/ | Flux 3 Klein main text encoder (T2I and Edit) |
+| [qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/main/text_encoders/qwen3.5_9b_flux3_prompt_upsampler_w4a8.safetensors) | models/text_encoders/ | Flux 3 Klein prompt upsampler (T2I and Edit; `/flux_image` runs it only with `enhance: true`) |
 
 - Ideogram and Qwen Image 2.1 Text Encoders
 > Both Ideogram 4 and Qwen Image 2.1 use Qwen 3 VL 8B as their text encoder. There are four distinct quantizations, higher quant means better prompt processing. INT8 is VRAM friendly, BF16 is best quality. You can also try W4A8 quant which is a 4 bit quant with 8 bit activations.
