@@ -97,7 +97,6 @@ Place these in ComfyUI's `models/` directories:
 | --- | --- | --- |
 | [ideogram4_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Ideogram-4/blob/main/diffusion_models/ideogram4_int8_convrot.safetensors) | models/unet/ (or models/diffusion_models/) | Ideogram 4 text-to-image |
 | [ideogram4_unconditional_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Ideogram-4/blob/main/diffusion_models/ideogram4_unconditional_int8_convrot.safetensors) | models/unet/ | Ideogram 4 (unconditional branch) |
-| [flux2-vae.safetensors](https://huggingface.co/Comfy-Org/flux2-dev/blob/main/split_files/vae/flux2-vae.safetensors) | models/vae/ | Ideogram 4 VAE |
 
 - Z-Image Turbo & Base - Image Generation
 > You only need to download one of these diffusion models, along with the VAE. NVFP4 is the lightest and fastest, while BF16 has the best quality.
@@ -130,7 +129,10 @@ Place these in ComfyUI's `models/` directories:
 | Model File | Location | Used By |
 | --- | --- | --- |
 | [flux3-image-klein-base-int8-convrot.safetensors](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/main/diffusion_models/flux3-image-klein-base-int8-convrot.safetensors) | models/diffusion_models/ | Flux 3 Klein T2I and Edit (INT8 Convrot base) |
-| [flux2-vae.safetensors](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/main/vae/flux2-vae.safetensors) | models/vae/ | Flux 3 Klein T2I and Edit (same file as the Ideogram 4 VAE) |
+
+- Ideogram and Flux 3 Klein VAE
+> Both Ideogram and Flux 3 Klein use the same variable auto encoder.
+| [flux2-vae.safetensors](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/main/vae/flux2-vae.safetensors) | models/vae/ | Flux 3 Klein T2I / Edit and Ideogram 4 VAE |
 
 ## Text Encoders
 
