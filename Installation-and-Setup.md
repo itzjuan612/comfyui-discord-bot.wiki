@@ -67,6 +67,7 @@ git clone https://github.com/ltdrdata/was-node-suite-comfyui
 git clone https://github.com/AlekPet/ComfyUI_Custom_Nodes_AlekPet
 git clone https://github.com/awdqwdasdg/Comfyui-Spectrum-Qwen2.1
 git clone https://github.com/yolain/ComfyUI-Easy-Use
+git clone https://github.com/T8mars/Comfyui-Qwen-Image-2.1-BlockCache-T8.git
 ```
 
 # 5. Download Model Weights
