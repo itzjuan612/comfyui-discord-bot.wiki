@@ -52,10 +52,10 @@ Clone these repositories into ComfyUI's `custom_nodes/` folder:
 | --- | --- | --- |
 | `ComfyUI-SeedVR2_VideoUpscaler` | https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler | SeedVR2 upscale workflow |
 | `ComfyUI-FlashVSR_Ultra_Fast` | https://github.com/lihaoyun6/ComfyUI-FlashVSR_Ultra_Fast/ | FlashVSR upscale workflow |
-| `KJNodes for ComfyUI` | https://github.com/kijai/ComfyUI-KJNodes | Ideogram 4 generator & prompt-gen workflow (provides `ResolutionSelector`, `CustomCombo`, `Ideogram4Scheduler`, `DualModelGuider`, `CFGOverride`, `ReferenceLatent`, `EmptyFlux2LatentImage`, `Flux2Scheduler`, `ImageScaleToTotalPixels`, `GetImageSize`, `Random Number`); Qwen Image 2.1 T2I (provides `PathchSageAttentionKJ` and `ResolutionSelector`) |
+| `KJNodes for ComfyUI` | https://github.com/kijai/ComfyUI-KJNodes | Ideogram 4 generator & prompt-gen workflow (provides `ResolutionSelector`, `CustomCombo`, `Ideogram4Scheduler`, `DualModelGuider`, `CFGOverride`, `ReferenceLatent`, `EmptyFlux2LatentImage`, `Flux2Scheduler`, `ImageScaleToTotalPixels`, `GetImageSize`, `Random Number`); Qwen Image 2.1 T2I & I2I (provides `PathchSageAttentionKJ`; `ResolutionSelector` for T2I) |
 | `was-node-suite-comfyui` | https://github.com/ltdrdata/was-node-suite-comfyui | SDXL text-to-image workflow (provides `CLIP Input Switch` and `VAE Input Switch` used to route bundled vs. separate CLIP/VAE) |
 | `AlekPet Nodes for ComfyUI` | https://github.com/AlekPet/ComfyUI_Custom_Nodes_AlekPet | Qwen Image 2.1 T2I (provides `GoogleTranslateTextNode` — translates the prompt auto → English before encoding) |
-| `Comfyui-Spectrum-Qwen2.1` | https://github.com/awdqwdasdg/Comfyui-Spectrum-Qwen2.1 | Qwen Image 2.1 T2I (provides `SpectrumQwenImage21` — sampling acceleration between the attention backend and the KSampler) |
+| `Comfyui-Qwen-Image-2.1-BlockCache-T8` | https://github.com/T8mars/Comfyui-Qwen-Image-2.1-BlockCache-T8 | Qwen Image 2.1 T2I (provides `QwenImage21BlockCacheT8` — block reuse between the guider and the KSampler) |
 | `ComfyUI-Easy-Use` | https://github.com/yolain/ComfyUI-Easy-Use | Qwen Image 2.1 T2I (**required** — the reworked T2I workflow will not load without it) |
 
 ```bash
@@ -65,10 +65,16 @@ git clone https://github.com/lihaoyun6/ComfyUI-FlashVSR_Ultra_Fast
 git clone https://github.com/kijai/ComfyUI-KJNodes
 git clone https://github.com/ltdrdata/was-node-suite-comfyui
 git clone https://github.com/AlekPet/ComfyUI_Custom_Nodes_AlekPet
-git clone https://github.com/awdqwdasdg/Comfyui-Spectrum-Qwen2.1
+git clone https://github.com/T8mars/Comfyui-Qwen-Image-2.1-BlockCache-T8
 git clone https://github.com/yolain/ComfyUI-Easy-Use
-git clone https://github.com/T8mars/Comfyui-Qwen-Image-2.1-BlockCache-T8.git
 ```
+
+Both Qwen Image 2.1 workflows patch attention with SageAttention (`PathchSageAttentionKJ`, `sage_attention: auto`), which needs the `sageattention` package in ComfyUI's Python environment:
+
+```bash
+python -m pip install sageattention
+```
+Depending on the exact Nvidia CUDA, Python and Pytorch version your backend runs on, this page has the exact SageAttention build for you: https://wildminder.github.io/AI-windows-whl/
 
 # 5. Download Model Weights
 
