@@ -87,9 +87,9 @@ Place these in ComfyUI's `models/` directories:
 
 | Model File | Location | Used By |
 | --- | --- | --- |
-| `SDXL.safetensors` | models/checkpoints/ | SDXL text-to-image & SDXL upscale (any SDXL checkpoint works) |
-| [qwen_3_06b_base.safetensors](https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/text_encoders/qwen_3_06b_base.safetensors) | models/clip/ | SDXL split-checkpoint text encoder (used when the checkpoint lacks a bundled CLIP) |
-| [qwen_image_vae.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/vae/qwen_image_vae.safetensors) | models/vae/ | SDXL split-checkpoint VAE (used when the checkpoint lacks a bundled VAE) |
+| [SDXL.safetensors](https://civitai.com/models/) | models/checkpoints/ | SDXL text-to-image & SDXL upscale (any SDXL checkpoint works, clicking will lead you to Civit.AI where you can pick up any model.) |
+| [qwen_3_06b_base.safetensors](https://huggingface.co/circlestone-labs/Anima/blob/main/split_files/text_encoders/qwen_3_06b_base.safetensors) | models/clip/ | SDXL split-checkpoint text encoder (used when the checkpoint lacks a bundled CLIP - eg Anima models) |
+| [qwen_image_vae.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/vae/qwen_image_vae.safetensors) | models/vae/ | SDXL split-checkpoint VAE (used when the checkpoint lacks a bundled VAE - eg Anima models) |
 
 - Ideogram
 
