@@ -5,6 +5,7 @@
 - Python 3.10+
 - ComfyUI running and accessible over HTTP (default port 8188)
 - A GPU (NVIDIA recommended) with sufficient VRAM
+- Spare memory (RAM+VRAM) for ComfyUI: 8 GB bare minimum (SDXL only), 32 GB recommended (all models)
 - A Discord bot token (create one at https://discord.com/developers/applications)
 - An LLM endpoint (OpenAI-compatible API, LM Studio, etc.)
 
